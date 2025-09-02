@@ -1,0 +1,56 @@
+body {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: url(myphoto.jpg) no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+/* Clickable letter button */
+.letter-button {
+  background: rgba(0, 0, 60, 0.7); /* semi-transparent navy */
+  padding: 20px 40px;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 1.5em;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.letter-button:hover {
+  background: rgba(0, 0, 60, 0.9);
+}
+
+/* Hidden letter container */
+.letter-container {
+  display: none; /* hidden by default */
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 60, 0.8); /* semi-transparent box */
+  padding: 30px;
+  border-radius: 15px;
+  max-width: 600px;
+  color: white;
+  text-align: left;
+  z-index: 10;
+}
+
+.letter-container button {
+  margin-top: 20px;
+  background: #001f4d;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.letter-container button:hover {
+  background: #003366;
+}
